@@ -1,0 +1,44 @@
+[
+  {
+    "fichier": "permis.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/7.x/svgs/solid/car.svg",
+    "sha256_original": "940e394096d6d93c26c8fe39da65db354d68adcfdc9c29ad49404e6b0a7afad9",
+    "modification": "Remplissage fixe en blanc. Traces et commentaires d attribution conserves."
+  },
+  {
+    "fichier": "mail.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/7.x/svgs/solid/envelope.svg",
+    "sha256_original": "3565d1f95d99a44a11771baf9680e224d5dc019fd832d1a27afb41f5d4f1d19d",
+    "modification": "Remplissage fixe en blanc. Traces et commentaires d attribution conserves."
+  },
+  {
+    "fichier": "adresse.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/7.x/svgs/solid/house.svg",
+    "sha256_original": "8b076b5846f917058aca54d8892168c9727aa2082e5d45d221f40bb1866d7c87",
+    "modification": "Remplissage fixe en blanc. Traces et commentaires d attribution conserves."
+  },
+  {
+    "fichier": "github.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/7.x/svgs/brands/github.svg",
+    "sha256_original": "61092c02fa2e95631eeb472b7fccd5230b0a5da3574847e22fecd974fad496d9",
+    "modification": "Remplissage fixe en blanc. Traces et commentaires d attribution conserves."
+  },
+  {
+    "fichier": "instagram.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/7.x/svgs/brands/instagram.svg",
+    "sha256_original": "634fe2c3cf90d44aef8527a05a5ce7a55f5ea9c37475d5e4c86315426a5bc39e",
+    "modification": "Remplissage fixe en blanc. Traces et commentaires d attribution conserves."
+  },
+  {
+    "fichier": "linkedin.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/7.x/svgs/brands/linkedin.svg",
+    "sha256_original": "5b0f1ff5219cf0f065b03c6aa0e26d26d4333b59e3d8efff4201d84deb9be1c6",
+    "modification": "Remplissage fixe en blanc. Traces et commentaires d attribution conserves."
+  },
+  {
+    "fichier": "telephone.svg",
+    "source": "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/7.x/svgs/solid/phone.svg",
+    "sha256_original": "7344547f9b0dd3b216c1cfca9b08c74d08a5b89ad0bf9b161fcbe0de9a3f8e85",
+    "modification": "Remplissage fixe en blanc. Traces et commentaires d attribution conserves."
+  }
+]
