@@ -1,35 +1,67 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+    <!-- Encodage et adaptation de l'affichage à la largeur de l'écran -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CV en ligne</title>
+    <!-- Chargement de la police Lato depuis Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <!-- Feuille de style du CV -->
     <link rel="stylesheet" href="css/style.css">
+    <!-- Description de la page pour les moteurs de recherche -->
     <meta name="description" content="Découvrez le CV de Xavier Eleuterio, développeur web en formation : compétences en HTML et CSS, parcours professionnel et formations.">
+    <!-- Icône affichée dans l'onglet du navigateur -->
     <link rel="icon" type="image/png" href="images/favicon.png">
 </head>
 <body>
+    <!-- En-tête : photo, identité et coordonnées -->
     <header>
-        <h1>Xavier Eleuterio</h1>
-        <p>Développeur Web et Web Mobile</p>
-        <a href="images/Portrait d’homme en costume colorisé.png">
-            <img src="images/Portrait d’homme en costume colorisé.png" alt="Photo de moi">
-        </a> 
-        <a href="mailto:xxavier554@hotmail.fr">
-            <img src="images/mail.svg" alt="">Mail
-        </a>
-        <a href="tel:0642262789">
-            <img src="images/telephone.svg" alt="">Téléphone
-        </a>
-        <a href="https://www.google.com/maps/search/?api=1&query=5+avenue+Anatole+France+75007+Paris">
-            <img src="images/adresse.svg" alt="">Adresse
-        </a>
-        <img src="images/permis.svg" alt=""><p>Permis B</p>
+        <!-- Photo cliquable pour ouvrir l'image originale -->
+        <div class="entete-photo">
+            <a href="images/Portrait d’homme en costume colorisé.png">
+                <img class="photo-profil" src="images/Portrait d’homme en costume colorisé.png" alt="Photo de moi">
+            </a> 
+        </div>
+        <!-- Nom et poste visé -->
+        <div class="entete-infos">
+            <h1>Xavier Eleuterio</h1>
+            <p class="poste">Développeur Web et Web Mobile</p>
+
+            <!-- Coordonnées et permis ; les icônes accompagnant du texte ont un alt vide -->
+            <div class="contacts">
+                <!-- Lien ouvrant l'application de messagerie -->
+                <a href="mailto:xxavier554@hotmail.fr">
+                    <img class="icone-contact" src="images/mail.svg" alt="">
+                    Mail
+                </a>
+                <!-- Lien vers l'adresse sur Google Maps -->
+                 <a href="https://www.google.com/maps/search/?api=1&query=5+avenue+Anatole+France+75007+Paris">
+                    <img class="icone-contact" src="images/adresse.svg" alt="">
+                    Adresse
+                </a>
+                <!-- Lien permettant de lancer un appel sur un appareil compatible -->
+                <a href="tel:0642262789">
+                    <img class="icone-contact" src="images/telephone.svg" alt="">
+                    Téléphone
+                </a>
+                <!-- Information sur le permis de conduire -->
+                <p>
+                    <img class="icone-contact" src="images/permis.svg" alt="">
+                    Permis B
+                </p>
+            </div>
+        </div>
     </header>
 
+    <!-- Contenu principal du CV, réparti en deux colonnes par le CSS -->
     <main>
-        <div>
-            <section>
+        <!-- Colonne de gauche : compétences et informations complémentaires -->
+        <div class="div-1">
+            <!-- Compétences techniques et niveaux représentés par des étoiles -->
+            <section class="competences">
                 <h2>Compétences</h2>
                 <p>
                     HTML 
@@ -49,22 +81,24 @@
                 </p>
             </section>
 
-            <section>
+            <!-- Langues : nom et niveau regroupés dans un même paragraphe -->
+            <section class="langues">
                 <h2>Langues</h2>
                 <p>
-                    <span>Français</span> 
+                    <span class="langue">Français</span> 
                     <span>Langue maternelle</span>
                 </p>
                 <p>
-                    <span>Anglais</span> 
+                    <span class="langue">Anglais</span> 
                     <span>Notions</span>
                 </p>
                 <p>
-                    <span>Allemand</span> 
+                    <span class="langue">Allemand</span> 
                     <span>Débutant</span>
                 </p>
             </section>
 
+            <!-- Qualités personnelles présentées sous forme de liste -->
             <section>
                 <h2>Qualités</h2>
                 <ul>
@@ -75,6 +109,7 @@
                 </ul>
             </section>
 
+            <!-- Loisirs et centres d'intérêt -->
             <section>
                 <h2>Centres d'intérêt</h2>
                 <ul>
@@ -86,8 +121,10 @@
             </section>
         </div>
 
-        <div>
-            <section>
+        <!-- Colonne de droite : présentation et parcours -->
+        <div class="div-2">
+            <!-- Présentation personnelle et objectif professionnel -->
+            <section class="profil">
                 <h2>Profil</h2>
                 <p>
                     Actuellement en formation de développeur web au Centre Européen de Formation, je développe mes compétences en HTML, CSS, Git, GitHub et référencement naturel. 
@@ -99,69 +136,93 @@
                 </p>
             </section>
 
-            <section>
+            <!-- Formations : diplôme et établissement regroupés, date séparée pour l'alignement -->
+            <section class="formations">
                 <h2>Formations</h2>
                 <p>
-                    <span>Formation Développeur Web</span>
-                     <span>Centre Européen de Formation</span>
-                    <span>En cours</span>
+                    <span>
+                        <span class="bold">Formation Développeur Web</span>
+                        <span>Centre Européen de Formation</span>
+                    </span>
+                    <span class="date">En cours</span>
                 </p>
                 <p>
-                    <span>Baccalauréat professionnel ELEEC</span>
-                    <span>Lycée Professionnel Régional Dominique Labroise</span>
-                    <span>2017</span>
+                    <span>
+                        <span class="bold">Baccalauréat professionnel ELEEC</span>
+                        <span>Lycée Professionnel Régional Dominique Labroise</span>
+                    </span>
+                    <span class="date">2017</span>
                 </p>
                 <p>
-                    <span>BEP ELEEC</span> 
-                    <span>Lycée Professionnel Régional Dominique Labroise</span>
-                    <span>2016</span>
+                    <span>
+                        <span class="bold">BEP ELEEC</span> 
+                        <span>Lycée Professionnel Régional Dominique Labroise</span>
+                    </span>
+                    <span class="date">2016</span>
                 </p>
                 <p>
-                    <span>Diplôme national du brevet</span>
-                    <span>Collège de la Haute Vezouze</span>
-                    <span>2014</span>
+                    <span>
+                        <span class="bold">Diplôme national du brevet</span>
+                        <span>Collège de la Haute Vezouze</span>
+                    </span>
+                    <span class="date">2014</span>
                 </p>
             </section>
 
-            <section>
+            <!-- Stages : intitulé et entreprise regroupés, période séparée -->
+            <section class="stages">
                 <h2>Stages</h2>
 
                 <p>
-                    <span>Stagiaire en maintenance électrique</span> 
-                    <span>Ferco SAS</span>
-                    <span>avril-juin 2017</span>
+                    <span>
+                        <span class="bold">Stagiaire en maintenance électrique</span> 
+                        <span>Ferco SAS</span>
+                    </span>
+                    <span class="date">avril-juin 2017</span>
                 </p>
                 <p>
-                    <span>Stagiaire en électricité du bâtiment</span> 
-                    <span>Ferco SAS</span>
-                    <span>Avril-juin 2016</span>
+                    <span>
+                        <span class="bold">Stagiaire en électricité du bâtiment</span> 
+                        <span>Ferco SAS</span>
+                    </span>
+                    <span class="date">Avril-juin 2016</span>
                 </p>
             </section>
 
-            <section>
+            <!-- Expériences : poste et employeur ou lieu regroupés, période séparée -->
+            <section class="professionnelle">
                 <h2>Expérience professionnelle</h2>
                 <p>
-                    <span>Agent d’expédition</span>
-                    <span>EQIOM</span>
-                    <span>2020 à aujourd’hui</span>
+                    <span>
+                        <span class="bold">Agent d’expédition</span>
+                        <span>EQIOM</span>
+                    </span>
+                    <span class="date">2020 à aujourd’hui</span>
                 </p>
                 <p>
-                    <span>Coupeur de verre</span> 
-                    <span>RIOU Glass</span>
-                    <span>2018 à 2020</span>
+                    <span>
+                        <span class="bold">Coupeur de verre</span> 
+                        <span>RIOU Glass</span>
+                    </span>
+                    <span class="date">2018 à 2020</span>
                 </p>
                 <p>
-                    <span>Gendarme adjoint volontaire</span> 
-                    <span>Villars-sous-Écot</span>
-                    <span>2017 à 2018</span>
+                    <span>
+                        <span class="bold">Gendarme adjoint volontaire</span> 
+                        <span>Villars-sous-Écot</span>
+                    </span>
+                    <span class="date">2017 à 2018</span>
                 </p>
             </section>
         </div>
     </main>
+    <!-- Pied de page : profil GitHub et date de mise à jour -->
     <footer>
+        <!-- Le texte alternatif donne un nom au lien composé uniquement d'une image -->
         <a href="https://github.com/xavier554">
-            <img src="images/github.svg" alt="Profil GitHub de Xavier">
+            <img class="icone-reseau" src="images/github.svg" alt="Profil GitHub de Xavier">
         </a>
+        <!-- Date lisible ; datetime fournit sa valeur au format année-mois-jour -->
         <p>
             Mis à jour le <time datetime="2026-12-06">06/12/2026</time>
         </p>
